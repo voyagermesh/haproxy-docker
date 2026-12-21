@@ -1,3 +1,3 @@
 # haproxy-docker
 
-HAProxy 3.3.6
+HAProxy 3.5.1
